@@ -1,4 +1,4 @@
-# Priyanshu Patel
+# Anex
 
 **Cloud security · Detection engineering · Digital forensics**
 
@@ -8,7 +8,7 @@ I'm a B.Tech Cyber Security student building tools that turn AWS misconfiguratio
 
 ### CloudShield | AWS security posture management
 
-Built during my cloud security internship at Techmicra IT Solutions. CloudShield audits AWS resources against 25 CIS AWS Foundations Benchmark v3.0 controls, then prioritizes findings by severity, exposure, and data sensitivity. Its assessment report connects findings to remediation steps.
+CloudShield audits AWS resources against 25 CIS AWS Foundations Benchmark v3.0 controls, then prioritizes findings by severity, exposure, and data sensitivity. Its assessment report connects findings to remediation steps.
 
 [Source and architecture](https://github.com/Anex-priyanshu/CloudShield) · [Sample assessment report](https://github.com/Anex-priyanshu/CloudShield/blob/main/docs/CloudShield_Enterprise_Assessment_Report.pdf)
 
